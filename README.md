@@ -30,11 +30,9 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat-square)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-895.10%20thousand%20lines%20of%20code-blue?style=flat-square)
-
 **🐱 My GitHub Data** 
 
-> 📦 4.9 kB Used in GitHub's Storage 
+> 📦 5.0 kB Used in GitHub's Storage 
  > 
 > 🏆 45 Contributions in the Year 2026
  > 
@@ -47,21 +45,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                15 commits          ███████░░░░░░░░░░░░░░░░░░   27.27 % 
-🌆 Daytime                14 commits          ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
-🌃 Evening                5 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
-🌙 Night                  21 commits          ██████████░░░░░░░░░░░░░░░   38.18 % 
+🌞 Morning                15 commits          ⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   26.79 % 
+🌆 Daytime                15 commits          ⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   26.79 % 
+🌃 Evening                5 commits           ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   08.93 % 
+🌙 Night                  21 commits          ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   37.50 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
-Tuesday                  4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
-Wednesday                19 commits          █████████░░░░░░░░░░░░░░░░   34.55 % 
-Thursday                 13 commits          ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
-Friday                   6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
-Saturday                 4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
-Sunday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Monday                   6 commits           ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.71 % 
+Tuesday                  4 commits           ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.14 % 
+Wednesday                19 commits          ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   33.93 % 
+Thursday                 14 commits          ⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   25.00 % 
+Friday                   6 commits           ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.71 % 
+Saturday                 4 commits           ⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.14 % 
+Sunday                   3 commits           ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   05.36 % 
 ```
 
 
@@ -78,25 +76,18 @@ No Activity Tracked This Week
 
 🐱‍💻 Projects: 
 No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               2 repos             ████████████░░░░░░░░░░░░░   50.00 % 
-ShaderLab                1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-C#                       1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+JavaScript               2 repos             ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   50.00 % 
+ShaderLab                1 repo              ⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   25.00 % 
+C#                       1 repo              ⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   25.00 % 
 ```
 
 
 
-**Timeline**
 
-![Lines of Code chart](https://raw.githubusercontent.com/NERD-Protocol/NERD-Protocol/main/assets/bar_graph.png)
-
-
- Last Updated on 03/12/2026 13:41:16 UTC
+ Last Updated on 03/12/2026 14:27:55 UTC
 <!--END_SECTION:waka-->
