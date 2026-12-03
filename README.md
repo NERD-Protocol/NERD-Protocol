@@ -36,7 +36,7 @@
 
 > 📦 4.9 kB Used in GitHub's Storage 
  > 
-> 🏆 44 Contributions in the Year 2026
+> 🏆 45 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -46,14 +46,28 @@
  > 
 **I'm an Early 🐤** 
 
-<svg width="720" viewBox="0 0 720 116" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">🌞 Morning</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">15 commits</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="6" width="100" height="8" rx="4" fill="#90CAF9"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">27.78%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">🌆 Daytime</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">13 commits</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="30" width="87" height="8" rx="4" fill="#90CAF9"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">24.07%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">🌃 Evening</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">5 commits</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="54" width="33" height="8" rx="4" fill="#90CAF9"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">9.26%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">🌙 Night</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">21 commits</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="78" width="140" height="8" rx="4" fill="#90CAF9"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">38.89%</text></svg>
+```text
+🌞 Morning                15 commits          ███████░░░░░░░░░░░░░░░░░░   27.27 % 
+🌆 Daytime                14 commits          ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
+🌃 Evening                5 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+🌙 Night                  21 commits          ██████████░░░░░░░░░░░░░░░   38.18 % 
+```
 📅 **I'm Most Productive on Wednesday** 
 
-<svg width="720" viewBox="0 0 720 188" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">Monday</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">6 commits</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="6" width="40" height="8" rx="4" fill="#90CAF9"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">11.11%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">Tuesday</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">4 commits</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="30" width="27" height="8" rx="4" fill="#90CAF9"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">7.41%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">Wednesday</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">19 commits</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="54" width="127" height="8" rx="4" fill="#90CAF9"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">35.19%</text><text x="0" y="88" font-family="monospace" font-size="13" fill="#c9d1d9">Thursday</text><text x="170" y="88" font-family="monospace" font-size="13" fill="#8b949e">12 commits</text><rect x="280" y="78" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="78" width="80" height="8" rx="4" fill="#90CAF9"/><text x="648" y="88" font-family="monospace" font-size="12" fill="#8b949e">22.22%</text><text x="0" y="112" font-family="monospace" font-size="13" fill="#c9d1d9">Friday</text><text x="170" y="112" font-family="monospace" font-size="13" fill="#8b949e">6 commits</text><rect x="280" y="102" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="102" width="40" height="8" rx="4" fill="#90CAF9"/><text x="648" y="112" font-family="monospace" font-size="12" fill="#8b949e">11.11%</text><text x="0" y="136" font-family="monospace" font-size="13" fill="#c9d1d9">Saturday</text><text x="170" y="136" font-family="monospace" font-size="13" fill="#8b949e">4 commits</text><rect x="280" y="126" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="126" width="27" height="8" rx="4" fill="#90CAF9"/><text x="648" y="136" font-family="monospace" font-size="12" fill="#8b949e">7.41%</text><text x="0" y="160" font-family="monospace" font-size="13" fill="#c9d1d9">Sunday</text><text x="170" y="160" font-family="monospace" font-size="13" fill="#8b949e">3 commits</text><rect x="280" y="150" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="150" width="20" height="8" rx="4" fill="#90CAF9"/><text x="648" y="160" font-family="monospace" font-size="12" fill="#8b949e">5.56%</text></svg>
+```text
+Monday                   6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+Tuesday                  4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+Wednesday                19 commits          █████████░░░░░░░░░░░░░░░░   34.55 % 
+Thursday                 13 commits          ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
+Friday                   6 commits           ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+Saturday                 4 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+Sunday                   3 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+```
 
 
 📊 **This Week I Spent My Time On** 
 
+```text
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
@@ -67,11 +81,15 @@ No Activity Tracked This Week
 
 💻 Operating System: 
 No Activity Tracked This Week
-
+```
 
 **I Mostly Code in JavaScript** 
 
-<svg width="720" viewBox="0 0 720 92" xmlns="http://www.w3.org/2000/svg"><text x="0" y="16" font-family="monospace" font-size="13" fill="#c9d1d9">JavaScript</text><text x="170" y="16" font-family="monospace" font-size="13" fill="#8b949e">2 repos</text><rect x="280" y="6" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="6" width="180" height="8" rx="4" fill="#90CAF9"/><text x="648" y="16" font-family="monospace" font-size="12" fill="#8b949e">50.00%</text><text x="0" y="40" font-family="monospace" font-size="13" fill="#c9d1d9">ShaderLab</text><text x="170" y="40" font-family="monospace" font-size="13" fill="#8b949e">1 repo</text><rect x="280" y="30" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="30" width="90" height="8" rx="4" fill="#90CAF9"/><text x="648" y="40" font-family="monospace" font-size="12" fill="#8b949e">25.00%</text><text x="0" y="64" font-family="monospace" font-size="13" fill="#c9d1d9">C#</text><text x="170" y="64" font-family="monospace" font-size="13" fill="#8b949e">1 repo</text><rect x="280" y="54" width="360" height="8" rx="4" fill="#172f45"/><rect x="280" y="54" width="90" height="8" rx="4" fill="#90CAF9"/><text x="648" y="64" font-family="monospace" font-size="12" fill="#8b949e">25.00%</text></svg>
+```text
+JavaScript               2 repos             ████████████░░░░░░░░░░░░░   50.00 % 
+ShaderLab                1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+C#                       1 repo              ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+```
 
 
 
@@ -80,5 +98,5 @@ No Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/NERD-Protocol/NERD-Protocol/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 13:32:19 UTC
+ Last Updated on 03/12/2026 13:41:16 UTC
 <!--END_SECTION:waka-->
