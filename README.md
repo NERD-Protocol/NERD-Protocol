@@ -10,16 +10,20 @@
 <h4 align="center">// want to work in GameDev<h4>
 
 <p>Already know theese languages as junior:</p>
-[![My Skills](https://skillicons.dev/icons?i=cs,cpp,html,css,js)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js">
+  </a>
+</p>
+
 <br>
 <p>Also have skills in this programs:</p>
-[![My Skills](https://skillicons.dev/icons?i=blender, unity)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=blender,unity">
+  </a>
+</p>
 
+Статистика типа:
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
-
-Пока тестовая херь
-![Taehyun's GitHub Repository Contribution stats](https://github-contributor-stats.vercel.app/api?username=NERD-Protocol)
-
-Тоже проверяю работоспособность
-![GitHub trophies](https://raw.githubusercontent.com/harshitt13/github-profile-trophy-games-edition/main/trophy.svg)
